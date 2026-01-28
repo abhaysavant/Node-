@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "npm": "^11.8.0",
+    "npm-install": "^1.11.2"
+  }
+}
